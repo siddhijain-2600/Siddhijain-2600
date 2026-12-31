@@ -1,2 +1,4 @@
-# Siddhjain-2600
-banner image
+![Siddhi Jain, Business Analytics](banner.svg)
+
+## About Me
+MBA student and aspiring business analyst. I turn raw data into clear business decisions.
