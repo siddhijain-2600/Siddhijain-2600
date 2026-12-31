@@ -1,1 +1,1 @@
-![Siddhi Jain, Business Analytics](banner .svg)
+![Siddhi Jain, Business Analytics](banner.svg)
